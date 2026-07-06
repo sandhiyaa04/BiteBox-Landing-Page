@@ -1,8 +1,8 @@
-# 🍔 Foodie - Responsive Landing Page
+# 🍔 BiteBox - Responsive Landing Page
 
 ## 📌 Project Overview
 
-Foodie is a modern and responsive landing page for a food delivery service. It is built using HTML5 and CSS3 with a clean and user-friendly design that works on desktop, tablet, and mobile devices.
+BiteBox is a modern and responsive landing page for a food delivery service. It is built using HTML5 and CSS3 with a clean and user-friendly design that works on desktop, tablet, and mobile devices.
 
 ## 🚀 Features
 
@@ -24,7 +24,7 @@ Foodie is a modern and responsive landing page for a food delivery service. It i
 ## 📁 Folder Structure
 
 ```
-Foodie-Landing-Page
+BiteBox-Landing-Page
 │
 ├── index.html
 ├── style.css
